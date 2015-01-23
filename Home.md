@@ -1,6 +1,6 @@
 ## Introdução
 
-O mkt-virtual-theme é um tema WordPress construído todo em cima de um conceito: [modularidade](http://pt.wikipedia.org/wiki/Modularidade).
+O mkt-virtual-theme é um tema WordPress construído em cima de um conceito: [modularidade](http://pt.wikipedia.org/wiki/Modularidade).
 
 > **Modularidade**: é um conceito onde o sistema ou software é divido em partes distintas. Compõe o ferramental necessário para um programa mais legível com uma melhor manutenção e melhor desempenho por meio da programação estruturada. – [Wikipedia](http://pt.wikipedia.org/wiki/Modularidade)
 
