@@ -1,10 +1,10 @@
 ## Introdução
 
-O mkt-virtual-theme é um tema WordPress construído em cima de um conceito: [modularidade](http://pt.wikipedia.org/wiki/Modularidade).
+O `mkt-virtual-theme` é um tema WordPress construído em cima de um conceito: [modularidade](http://pt.wikipedia.org/wiki/Modularidade).
 
 > **Modularidade**: é um conceito onde o sistema ou software é divido em partes distintas. Compõe o ferramental necessário para um programa mais legível com uma melhor manutenção e melhor desempenho por meio da programação estruturada. – [Wikipedia](http://pt.wikipedia.org/wiki/Modularidade)
 
-Sem definir uma estrutura engessada, o mkt-virtual-theme possibilita que todos os tipos de sites WordPress sejam construídos em cima dele.
+Sem definir uma estrutura engessada, o `mkt-virtual-theme` possibilita que todos os tipos de sites WordPress sejam construídos em cima dele.
 
 Usando algumas funções disponibilizadas pelo tema, você poderá construir interfaces pequenas ou grandes, simples ou complexas, com uma facilidade incrível. Um pequeno exemplo:
 
@@ -20,13 +20,13 @@ components/header.php:
 </header>
 ```
 
-Além disso, o mkt-virtual-theme também conta com sistema de layouts, gerenciador de pacotes, ferramentas de automação, padronização de código e sugere um interessante método para escrever seu CSS.
+Além disso, o `mkt-virtual-theme` também conta com sistema de layouts, gerenciador de pacotes, ferramentas de automação, padronização de código e sugere um interessante método para escrever seu CSS.
 
-Explore cada um desses itens para conhecer todos os benefícios de utilizar o mkt-virtual-theme.
+Explore cada um desses itens para conhecer todos os benefícios de utilizar o `mkt-virtual-theme`.
 
 ## Nota importante
 
-O mkt-virtual-theme ainda está em desenvolvimento contínuo. Por favor contribua com melhorias e *patches* para bugs.
+O `mkt-virtual-theme` ainda está em desenvolvimento contínuo. Por favor contribua com melhorias e *patches* para bugs.
 
 Este tema foi pensado para ser facilmente compreendido por qualquer desenvolvedor WordPress. Por causa disso, muitas funcionalidades e código foram escritos para serem utilizados de forma procedural. 
 
